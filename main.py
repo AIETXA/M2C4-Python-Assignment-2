@@ -72,5 +72,20 @@ print(mi_lista)
 
 
 ### Ejercicio 9
-mi_tupla = mi_tupla + (4,)
-print(mi_tupla)
+post = ('Título del día', 'Noticia del día', 'Foto del día', )
+print('Id original:', id(post))
+
+post += ('publicado',)
+print('Id después de agregar 1 elemento:', id(post))
+
+post += ('publicado', 'Mia Meyer',)
+print('Id despues de agregar 2 elementos:', id(post))
+
+título, subtítulo,  imagen, cuerpo, contenido, autor = post
+
+print('Título:', título)
+print('Subtítulo:', subtítulo)
+print('Imagen:', imagen)
+print('Cuerpo:', cuerpo)
+print('Contenido:', contenido)
+print('Autor:', autor)
